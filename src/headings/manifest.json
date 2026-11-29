@@ -74,10 +74,6 @@
       "file": "_big.svg",
       "advance": 2288
     },
-    "Bouquets": {
-      "file": "_bouquets.svg",
-      "advance": 4634
-    },
     "Browse": {
       "file": "_browse.svg",
       "advance": 3902
@@ -97,10 +93,6 @@
     "Cheer": {
       "file": "_cheer.svg",
       "advance": 2526
-    },
-    "Ciphers": {
-      "file": "_ciphers.svg",
-      "advance": 3228
     },
     "Condolences": {
       "file": "_condolences.svg",
@@ -173,10 +165,6 @@
     "Fear": {
       "file": "_fear.svg",
       "advance": 2425
-    },
-    "Floral": {
-      "file": "_floral.svg",
-      "advance": 3041
     },
     "For": {
       "file": "_for.svg",
@@ -297,10 +285,6 @@
     "Let's": {
       "file": "_let=27s.svg",
       "advance": 2446
-    },
-    "Lexicon": {
-      "file": "_lexicon.svg",
-      "advance": 3864
     },
     "Likewise": {
       "file": "_likewise.svg",
@@ -646,6 +630,10 @@
       "file": "bleeds.svg",
       "advance": 2505
     },
+    "bouquets": {
+      "file": "bouquets.svg",
+      "advance": 3621
+    },
     "business": {
       "file": "business.svg",
       "advance": 3372
@@ -685,6 +673,10 @@
     "choice": {
       "file": "choice.svg",
       "advance": 2554
+    },
+    "ciphers": {
+      "file": "ciphers.svg",
+      "advance": 2906
     },
     "come": {
       "file": "come.svg",
@@ -785,6 +777,10 @@
     "felt": {
       "file": "felt.svg",
       "advance": 1323
+    },
+    "floral": {
+      "file": "floral.svg",
+      "advance": 2294
     },
     "florist's!": {
       "file": "florist=27s=21.svg",
@@ -925,6 +921,10 @@
     "laugh": {
       "file": "laugh.svg",
       "advance": 2366
+    },
+    "lexicon": {
+      "file": "lexicon.svg",
+      "advance": 3019
     },
     "like": {
       "file": "like.svg",
@@ -1344,7 +1344,7 @@
     }
   },
   "headings": [
-    "A Lexicon of Ciphers",
+    "A lexicon of ciphers",
     "Aaaaaaaaaa",
     "About time",
     "Acceptance",
@@ -1380,7 +1380,7 @@
     "Don't give up",
     "Don't make promises you can't keep",
     "Drink?",
-    "Encrypt and Decrypt Floral Bouquets",
+    "Encrypt & Decrypt",
     "Enjoy",
     "Evil laugh",
     "Fair enough",
@@ -1543,6 +1543,7 @@
     "You're not my type",
     "You've changed",
     "You've gotta be kidding me",
+    "floral bouquets",
     "– to –"
   ]
 }
