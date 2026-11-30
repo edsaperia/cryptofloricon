@@ -372,7 +372,8 @@ ${scripts.map(s => `<script src="${r}assets/${s}?v=${VERSION}"></script>`).join(
     description: DESCRIPTIONS.home,
     bodyClass: 'home',
     main: r => `
-<h1 class="title home-title"><span class="line">A Lexicon of Ciphers</span> <span class="joiner">&ndash; to &ndash;</span> <span class="line">Encrypt &amp; Decrypt</span> <span class="line">Floral Bouquets</span></h1>
+<h1 class="title home-title">${drawn('A lexicon of ciphers – to – Encrypt & Decrypt floral bouquets',
+  [['line', 'A lexicon of ciphers'], ['joiner', '– to –'], ['line', 'Encrypt & Decrypt'], ['line', 'floral bouquets']])}</h1>
 ${divider(r, 'large')}
 <p class="intro">Emails, texts, tweets... we are a messaging culture, submerged in an endless deluge of communication. Sometimes, though, we are lost for words. This system makes it a little easier to say those difficult things.</p>
 <p class="calls"><a class="call" href="${r}decode/">&bull; Decode a Message &bull;</a> <span class="joiner">&ndash; or &ndash;</span> <a class="call" href="${r}encode/">&bull; Send a Message &bull;</a></p>`

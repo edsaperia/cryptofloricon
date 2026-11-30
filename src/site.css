@@ -153,11 +153,13 @@ img { vertical-align: middle; max-width: 100%; }
 /* One size throughout (Ed, 27b): the long phrase wraps, balanced, as
    "Encrypt and Decrypt / Floral Bouquets" where it does not fit. */
 
-/* The home title follows the book's title page (Ed, 82e, 2026-11-27): the body
-   face in four lines, "– to –" smaller; upright and a little smaller than the book's
-   proportions on the site (Ed, 2026-11-27). */
-.home-title { font: 1.35em/1.7 var(--body-font); word-spacing: normal; }
-.home-title .joiner { font-style: normal; font-size: 0.7em; line-height: 2.43; }
+/* The home title (Ed, 2026-11-29): Andrade, with capitals only where Ed set them
+   ("A lexicon of ciphers / – to – / Encrypt & Decrypt / floral bouquets"), since
+   eight swash capitals together looked excessive. Its lines are spaced so no
+   swash or descender of one line comes within about 14px of the next, measured
+   in a browser at 320px, 390px and 1000px wide (2026-11-29). */
+.home-title { line-height: 2.3; }
+.home-title .drawn svg { margin: 0.65em 0; }
 
 h2 { font-variant: small-caps; font-weight: normal; font-size: 1.25em; line-height: var(--line); margin: var(--line) 0 var(--half); }
 h2 a { text-decoration: none; }
@@ -391,6 +393,8 @@ h2 a { text-decoration: none; }
   .border { padding-left: 10px; padding-right: 10px; }
   /* Andrade's swash capitals and descenders reach well outside the letters' box. */
   .title { font-size: 1.516em; padding-left: 20px; padding-right: 20px; }
+  /* The home title keeps its four lines on the narrowest phones (320px). */
+  .home-title { font-size: 1.3em; padding-left: 12px; padding-right: 12px; }
   .flower-btn { font-size: 0.6em; letter-spacing: -0.02em; }
   .flower-picker { --flower-img: 72px; }
 }
